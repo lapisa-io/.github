@@ -58,16 +58,21 @@ versioned interface evidence.
 
 ### Early stage, real software
 
-Lapisa is in early development. We are beginning with Python dependency
-updates, building the evidence and trust required before broadening the
-ecosystems and decisions we cover.
+Lapisa is live across **Python, JavaScript/TypeScript, and Go** dependency
+pull requests. Every verdict is computed statically from published package
+surfaces and repository usage, without executing repository code or relying on
+CI check status.
 
-We are looking for a small number of **design partners** who maintain active
-Python projects and regularly face dependency-update queues. Good partners
-want fewer interruptions, care deeply about false confidence, and are willing
-to examine real `safe`, `caution`, `unknown`, and `breaking` cases with us.
+- **Install the GitHub App:** [github.com/apps/lapisa-io](https://github.com/apps/lapisa-io)
+- **Onboarding & coverage boundaries:** [lapisa.io/onboarding.html](https://lapisa.io/onboarding.html)
 
-If that sounds like your project, we would like to hear from you at
+We also work directly with a small number of **design partners** who maintain
+active Python, JavaScript/TypeScript, or Go projects and regularly face
+dependency-update queues. Good partners want fewer interruptions, care deeply
+about false confidence, and are willing to examine real `safe`, `caution`,
+`unknown`, and `breaking` cases with us.
+
+For design-partner inquiries or enterprise workflows, reach us at
 [hello@lapisa.io](mailto:hello@lapisa.io). You can also follow our work here or
 visit [lapisa.io](https://lapisa.io).
 
